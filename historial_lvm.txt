@@ -1,0 +1,53 @@
+    1  vim vagrant filr
+    2  exit
+    3  sudo fdisk -l
+    4  exit
+    5  sudo fdisk -l
+    6  sudo fdisk /dev/sdd
+    7  p
+    8  sudo mkswap /dev/sdd1
+    9  sudo swapon /dev/sdd1
+   10  free -h
+   11  swapon -s
+   12  sudo fdisk /dev/sdc
+   13  sudo wipefs -a /dev/sdc1
+   14  sudo wipefs -a /dev/sdc2
+   15  sudo wipefs -a /dev/sdd2
+   16  sudo wipefs -a /dev/sdd3
+   17  sudo wipefs -a /dev/sdd4
+   18  sudo wipefs -a /dev/sdd5
+   19  sudo wipefs -a /dev/sdd6
+   20  sudo pvcreate /dev/sdd2 /dev/sdd3 /dev/sdd5 /dev/sdd6 /dev/sdc1 /dev/sdc2
+   21  sudo vgcreate vg_datos /dev/sdc1 /dev/sdd2
+   22  pvs
+   23  sudo pvs
+   24  sudo vgcreate vg_web /dev/sdc2
+   25  sudo pvs
+   26  sudo lvcreate -L 1G vg_web -n lv_web1
+   27  sudo lvcreate -L 512M vg_web -n lv_web2
+   28  sudo lvcreate -L 512M vg_web -n lv_web3 
+   29  sudo lvs
+   30  sudo pvs
+   31  sudo fdisk -l
+   32  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web1
+   33  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web2
+   34  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web3
+   35  ls -l
+   36  sudo pvs
+   37  sudo lvs
+   38  cd
+   39  cat
+   40  ls
+   41  pwd
+   42  ssh-keygen -t ed25519 -C "tu_mail"
+   43  ls-la
+   44  ls - la
+   45  ls -la
+   46  cd .ssh
+   47  ls -l
+   48  cat id_ed25519.pub 
+   49  cd
+   50  pwd
+   51  git clone git@github.com:lobito208/TP2_LUCAS_PI-EIRO.git
+   52  cd TP2_LUCAS_PI-EIRO
+   53  sudo pvs.txt
